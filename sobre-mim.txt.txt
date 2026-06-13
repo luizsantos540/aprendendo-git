@@ -1,0 +1,4 @@
+Meu nome é Luiz Manoel
+Estou aprendendo sobre git e GitHub.
+Tenho boa base em front-end e um pouco de domínio em back-end.
+Crio automações com python, IA e manipulação de dados.
